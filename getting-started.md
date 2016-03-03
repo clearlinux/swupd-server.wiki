@@ -4,7 +4,7 @@ This guide provides a basic overview to using swupd-server.
 
 ## Defining a bundle set
 
-Both swupd-server and swupd-client (hereafter referred to as SWUPD) use bundles to describe collections of software. This concept is very similar to "package groups" used by other software update or package management systems. However, SWUPD is different in that it only understands bundles, not individual packages. For an overview of how Clear Linux uses bundles, see [the bundle overview](https://clearlinux.org/documentation/bundles_overview.html)
+Both swupd-server and swupd-client (hereafter referred to as SWUPD) use bundles to describe collections of software. This concept is very similar to "package groups" used by other software update or package management systems. However, SWUPD is different in that it only understands bundles, not individual packages. For an overview of how Clear Linux uses bundles, see [the bundle overview](https://clearlinux.org/documentation/bundles_overview.html).
 
 To define a bundle for swupd-server to use:
 
