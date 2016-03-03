@@ -49,7 +49,7 @@ EOF
 
 And then some tooling could copy the complete file hierarchy (chroot) within /home/user/my-custom-bundle/ to seed the location recognized by swupd-server (see the next section).
 
-However the chroots are created does not matter. But one chroot must exist per bundle. The next section describes where to populate the chroots for use by swupd-server.
+However the chroots are created does not matter. But one bundle definition must map to one chroot. The next section describes where to populate the chroots for use by swupd-server.
 
 ## Instantiating the bundle chroots
 
