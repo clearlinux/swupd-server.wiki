@@ -23,7 +23,7 @@ $ touch os-core
 
 ### Clear Linux example
 
-In the case of Clear Linux, bundle contents are defined within the bundle files as a list of RPM subpackages to be included within the bundle. For instance, if the os-core bundle should include three subpackages (filesystem, glibc, and linux), then the Clear Linux bundle definition could be created as follows:
+In the case of Clear Linux, bundle contents are defined within the bundle files as a list of RPM subpackages that comprise the bundle. For instance, if the os-core bundle should include three subpackages (filesystem, glibc, and linux), then the Clear Linux bundle definition could be created as follows:
 
 ```
 $ cat > os-core << EOF
@@ -35,7 +35,7 @@ EOF
 
 Then, those three subpackages would be installed with an RPM package manager (yum, etc.) to a chroot in a special location recognized by swupd-server (see the next section for details).
 
-But, there is no requirement to use RPMs/DEBs/etc to describe bundles.
+But, there is no requirement to use RPMs/DEBs/etc to describe bundles. Other approaches are possible.
 
 ### Other approaches
 
@@ -49,7 +49,7 @@ EOF
 
 And then some tooling could copy the complete file hierarchy (chroot) within /home/user/my-custom-bundle/ to seed the location recognized by swupd-server (see the next section).
 
-However the chroots are created does not matter. But they must exist. The next section describes where to populate the bundle chroots for swupd-server.
+However the chroots are created does not matter. But one chroot must exist per bundle. The next section describes where to populate the chroots for use by swupd-server.
 
 ## Instantiating the bundle chroots
 
