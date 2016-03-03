@@ -9,4 +9,4 @@ build, and packs composed of binary deltas and/or fullfiles.
 
 # Getting started
 
-To see what it required to start using swupd-server, see the [[getting started guide|getting-started]].
+To see what is required to start using swupd-server, see the [[getting started guide|getting-started]].
