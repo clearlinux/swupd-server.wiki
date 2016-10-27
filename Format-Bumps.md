@@ -24,7 +24,7 @@ First, we introduce some terminology used in the process steps.
 
 ## Process steps
 
-1. Incorporate relevant breaking changes into the build system. For example, if there are breaking changes are to be introduced for SWUPD, a swupd-server and/or swupd-client release is incorporated. Note that swupd-server and swupd-client must be format-compatible.
+1. Incorporate relevant breaking changes into the build system. For example, if there are breaking changes to be introduced for SWUPD, a swupd-server and/or swupd-client release is incorporated. Note that swupd-server and swupd-client must be format-compatible.
 2. Create bundle chroots for a +20 version. Set `/usr/share/defaults/swupd/format` to **formatN+1** in the bundle containing swupd-client.
 3. Create update content for the +20 version, with **formatN+1** passed to `swupd_create_update`.
 4. Duplicate bundle chroots from the +20 version for the +10 version.
