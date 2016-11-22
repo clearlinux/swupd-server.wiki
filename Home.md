@@ -14,3 +14,7 @@ To see what is required to start using swupd-server, see the [[getting started g
 # Format Bump HOWTO
 
 SWUPD permits introduction of breaking changes into an OS update stream. For details see [[this page|Format-Bumps]].
+
+# Reporting bugs
+
+See [[Reporting-bugs]].
