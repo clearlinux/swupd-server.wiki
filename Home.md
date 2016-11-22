@@ -18,6 +18,7 @@ SWUPD permits introduction of breaking changes into an OS update stream. For det
 # Technical Implementation
 
 * [[Hash-calculation]]
+* [[Manifest-metadata]]
 
 # Reporting bugs
 
