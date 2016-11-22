@@ -19,7 +19,7 @@ Every manifest body contains newline-separated entries, with each entry field ta
 
 ### File types
 
-* _F_: indicates a regular file
+* *F*: indicates a regular file
 * *D*: indicates a directory
 * *L*: indicates a symbolic link
 
