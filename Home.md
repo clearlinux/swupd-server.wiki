@@ -15,6 +15,10 @@ To see what is required to start using swupd-server, see the [[getting started g
 
 SWUPD permits introduction of breaking changes into an OS update stream. For details see [[this page|Format-Bumps]].
 
+# Technical Implementation
+
+* [[Hash-calculation]]
+
 # Reporting bugs
 
 See [[Reporting-bugs]].
