@@ -1,4 +1,4 @@
-This page outlines how manifest entries change between two versions, organized by the file type of a given entry.
+This page outlines how manifest entries change between two versions, organized by the file type of a given entry. An overview of the entry metadata fields is described at [[Manifest-metadata]].
 
 # Files
 
