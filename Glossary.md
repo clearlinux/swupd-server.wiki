@@ -6,7 +6,7 @@ This page documents a list of terms relating to swupd-server.
 
 ## manifest
 
-A structured text file that references [update content](#update content)
+A structured text file that references [update content](#update-content)
 
 ## update content
 
