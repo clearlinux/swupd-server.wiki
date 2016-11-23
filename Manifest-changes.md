@@ -17,3 +17,10 @@ This page outlines how manifest entries change between two versions, organized b
 | File has base or extended attributes changed | F...&nbsp;(file_hash_1)&nbsp;(version_1) | F...&nbsp;(file_hash_2)&nbsp;(to_version) |
 | File becomes a directory | F...&nbsp;(file_hash_1)&nbsp;(version_1) | D...&nbsp;(file_hash_2)&nbsp;(to_version) |
 | File becomes a symbolic link | F...&nbsp;(file_hash_1)&nbsp;(version_1) | L...&nbsp;(file_hash_2)&nbsp;(to_version) |
+
+# Directories
+
+| Case | From manifest | To Manifest |
+| --- | --- | --- |
+| New directory | It doesn't exist | D...&nbsp;(new_file_hash)&nbsp;(to_version) |
+| Directory not changed or renamed | F...&nbsp;(file_hash_1)&nbsp;(version_1) | F...&nbsp;(file_hash_1)&nbsp;(version_1) |
