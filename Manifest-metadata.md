@@ -15,6 +15,8 @@ Every manifest body contains newline-separated entries, with each entry field ta
 
 * *M*: indicates a bundle manifest
 
+*Note:* There are currently no modifiers supported for MoM metadata.
+
 ## Bundle manifest metadata
 
 ### File types
