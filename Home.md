@@ -22,6 +22,9 @@ SWUPD permits introduction of breaking changes into an OS update stream. For det
 * [[Manifest-changes]]
 * [[Web-content]]
 
+# Client Documentation
+
+The client-side component of SWUPD lives in a [[separate repo|https://github.com/clearlinux/swupd-client]], with documentation located [[here|https://github.com/clearlinux/swupd-client/wiki]].
 # Reporting bugs
 
 See [[Reporting-bugs]].
