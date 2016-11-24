@@ -2,7 +2,7 @@
 
 A SWUPD [[manifest|Glossary#manifest]] is a structured file with a _header_ and a _body_. A blank line separates the header from the body. Each line of the header and body is composed of multiple tab-separated fields.
 
-# Header structure:
+# Header structure
 
 Each line in the header has 2 fields; the first is a keyword, and the second is a value. Accepted keywords are:
 
