@@ -30,4 +30,38 @@ Note that a hash of all zero's (0000000...) in SWUPD has a special meaning: file
 
 # Technical details
 
-TODO
+SWUPD uses HMAC with SHA256 to calculate hashes, as follows.
+
+## Definitions
+
+The `update_stat` struct is defined as:
+
+```
+struct update_stat {
+	uint64_t st_mode;
+	uint64_t st_uid;
+	uint64_t st_gid;
+	uint64_t st_rdev;
+	uint64_t st_size;
+};
+```
+
+All fields above are taken from a `struct stat` after calling `lstat`.
+
+## Hash calculation with extended attributes:
+1. Calculate HMAC-SHA256 for the file's extended attribute blob, using the `update_stat` contents as the key.
+2. Calculate HMAC-SHA256 for file data (defined below), using the hash from the previous step as the key.
+
+## Hash calculation without extended attributes:
+1. Calculate HMAC-SHA256 for the null string (zero length), using the `update_stat` contents as the key.
+2. Calculate HMAC-SHA256 for file data (defined below), using the hash from the previous step as the key.
+
+## File data
+
+The "data" used for HMAC-SHA256 calculations varies depending on file type.
+
+|File type|Data|
+|---|---|
+|Normal file| raw bytes from file|
+|Directory|the string "DIRECTORY"|
+|Symlink|the string value of the symlink, as determined by `readlink(2)`|
