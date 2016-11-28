@@ -1,6 +1,6 @@
 # Overview
 
-The swupd-server, when building an update, must detect that a file has changed. This happens by computing the hash of a file (see [[Hash-calculation]]). If the current version file hash is different from the prior version file hash, then the file data or file metadata must have changed. There are many cases of such changes, with code for detecting/handling the various cases. Each case is defined below.
+The swupd-server, when building an update, must detect that a file has changed. This happens by computing the hash of a file (see [[Hash-calculation]]). If the current version file hash is different from the prior version file hash, then the file data or file metadata must have changed. There are many cases of such changes, with code for detecting/handling the various cases. Each case should be defined below (currently incomplete).
 
 # Types of file changes
 
