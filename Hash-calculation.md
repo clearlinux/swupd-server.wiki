@@ -21,4 +21,4 @@ and you can compare their content using your preferred data hash helper:
 $ sha256sum file1 file2
 ```
 
-Note that a hash of all zero's (0000000000000000000000000000000000000000000000000000000000000000) in SWUPD has a special meaning: file has no hash. This can happen for a number of reasons, such as: the file does not exist, the file is a deleted file in a Manifest, or an internal error happened that caused the hash computation to fail.
+Note that a hash of all zero's (0000000...) in SWUPD has a special meaning: file has no hash. This can happen for a number of reasons, such as: the file does not exist, the file is a deleted file in a Manifest, or an internal error happened that caused the hash computation to fail.
