@@ -13,7 +13,7 @@ Every manifest body contains newline-separated entries, with each entry field ta
  
 ### File types
 
-* *M*: indicates a bundle manifest
+* **M**: indicates a bundle manifest
 
 *Note:* There are currently no modifiers supported for MoM metadata.
 
@@ -21,20 +21,20 @@ Every manifest body contains newline-separated entries, with each entry field ta
 
 ### File types
 
-* *F*: indicates a regular file
-* *D*: indicates a directory
-* *L*: indicates a symbolic link
+* **F**: indicates a regular file
+* **D**: indicates a directory
+* **L**: indicates a symbolic link
 
 ### First modifier
 
-* *d*: indicates a deleted file/directory/symbolic link
+* **d**: indicates a deleted file/directory/symbolic link
 
 ### Second modifier
 
-* *C*: indicates a configuration file
-* *s*: indicates a state file
-* *b*: indicates a boot file
+* **C**: indicates a configuration file
+* **s**: indicates a state file
+* **b**: indicates a boot file
 
 ### Third modifier
 
-* *r*: indicates a renamed file
+* **r**: indicates a renamed file
