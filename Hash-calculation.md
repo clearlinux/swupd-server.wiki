@@ -1,3 +1,5 @@
+# Introduction
+
 Most developers will be familiar with computing the hash of file data, using a well known hash function and key. For example when you run:
 
 ```
@@ -25,3 +27,7 @@ Note that a hash of all zero's (0000000...) in SWUPD has a special meaning: file
 * the file does not exist
 * the file is a deleted file in a Manifest
 * an internal error happened that caused the hash computation to fail
+
+# Technical details
+
+TODO
