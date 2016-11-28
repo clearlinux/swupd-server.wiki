@@ -29,7 +29,9 @@ This page outlines how manifest entries change between two versions, organized b
 | Directory was already deleted | .d..&nbsp;(0000000000)&nbsp;(version_1) | .d..&nbsp;(0000000000)&nbsp;(version_1) |
 | Directory has base or extended attributes changed | D...&nbsp;(file_hash_1)&nbsp;(version_1) | D...&nbsp;(file_hash_2)&nbsp;(to_version) |
 
-*Note:* It's currently not possible for directories to change to files or symbolic links. See https://github.com/clearlinux/swupd-server/issues/50.
+**Note:** It's currently not possible for directories to change to files or symbolic links. See https://github.com/clearlinux/swupd-server/issues/50.
+
+**Note:** Because the rename detection excludes directories and peers that are directories, there is no rename case from/to a directory. This is why there is no 'D..r' entry in the table above.
 
 # Symbolic Links
 
@@ -43,3 +45,5 @@ This page outlines how manifest entries change between two versions, organized b
 | Symlink has base or extended attributes changed | L...&nbsp;(file_hash_1)&nbsp;(version_1) | L...&nbsp;(file_hash_2)&nbsp;(to_version) |
 | Symlink becomes a file | L...&nbsp;(file_hash_1)&nbsp;(version_1) | F...&nbsp;(file_hash_2)&nbsp;(to_version) |
 | Symlink becomes a directory | L...&nbsp;(file_hash_1)&nbsp;(version_1) | D...&nbsp;(file_hash_2)&nbsp;(to_version) |
+
+**Note:** Because the rename detection excludes symlinks and peers that are symlinks, there is no rename case from/to a symlink. This is why there is no 'L..r' entry in the table above.
