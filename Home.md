@@ -32,6 +32,7 @@ SWUPD permits introduction of breaking changes into an OS update stream. For det
 * [[Manifest-metadata]]
 * [[Manifest-changes]]
 * [[Manifest-structure]]
+* [[Type-changes]]
 * [[Web-content]]
 
 # Glossary
