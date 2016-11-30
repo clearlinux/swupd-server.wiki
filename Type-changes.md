@@ -15,5 +15,5 @@ Whenever a new build is created, bundle manifests are produced for every *change
 
 |Original type|New type|Reason unsupported|
 |---|---|---|
-|directory|file|Because swupd-client performs an update based on lexicographic-sorted manifests (by filename), contents of non-empty directories are not removed before replacing a directory with a file (because the toplevel directory of a directory tree removal is listed first). A special case is needed to recursively delete the original directory's contents before replacing the directory, similar to what is done when a directory is marked deleted (`.d..`) in the manifest.|
-|directory|symlink|Same reasoning as above.|
+|directory|file|**Note: possibly inaccurate** Because swupd-client performs an update based on lexicographic-sorted manifests (by filename), contents of non-empty directories are not removed before replacing a directory with a file (because the toplevel directory of a directory tree removal is listed first). A special case is needed to recursively delete the original directory's contents before replacing the directory, similar to what is done when a directory is marked deleted (`.d..`) in the manifest.|
+|directory|symlink|**Note: possibly inaccurate** Same reasoning as above.|
