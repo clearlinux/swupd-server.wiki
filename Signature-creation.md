@@ -1,3 +1,3 @@
-If swupd-client is built with the `--enable-signature-verification` configure option set, it will download a `Manifest.MoM.sig` file for the relevant version, which is a detached PKCS7 signature of the `Manifest.MoM` for the same version.
+If swupd-client is built with the `--enable-signature-verification` configure option set, it will download a `Manifest.MoM.sig` file for the relevant version, which is a detached PKCS7 signature of the `Manifest.MoM` for the same version, and perform a verification of that signature.
 
 However, swupd-server does not ship with support to create the detached signature. Instead, the signature must be created separately. One option is to use the [mixer-tools](https://github.com/clearlinux/mixer-tools) as part of your DevOps flow, which supports creating the signature using a configurable path to a certificate. See the `sign_manifest_mom()` function in the [helpers file](https://github.com/clearlinux/mixer-tools/blob/master/helpers).
