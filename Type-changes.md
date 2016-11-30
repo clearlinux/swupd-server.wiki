@@ -9,7 +9,7 @@ Whenever a new build is created, bundle manifests are produced for every *change
 |symlink|file|replace symlink with file|
 |symlink|directory|replace symlink with directory|
 
-*Note:* Because file paths in manifests never have path components that are symlinks, replacing symlinks with files of a different type has no side effects.
+*Note:* Because filenames in manifests never have path components that are symlinks, replacing symlinks with files of a different type has no side effects.
 
 # Unsupported type changes
 
