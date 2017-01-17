@@ -1,3 +1,7 @@
+**Note:** This page is a work in progress, with incomplete content. If you are building an RPM distro, one production-ready solution to run swupd-server is the [Mixer](https://clearlinux.org/documentation/mixer.html), used by the Clear Linux OS to build releases.
+
+***
+
 # Getting started with swupd-server
 
 This guide provides a basic overview to using swupd-server.
