@@ -2,7 +2,7 @@
 
 The SWUPD project permits a distro builder to introduce breaking changes to the OS; the breaking changes could be for SWUPD (client and/or server) itself, or any other changes of behavior in the distro that are impossible or difficult to solve by keeping backward compatibility with previous behavior. A breaking change of this nature is implemented through a SWUPD format change (also called a format bump). SWUPD formats are represented by positive integers and are incremented whenever a format change is deployed.
 
-More details about how this feature relates to using the Clear Linux mixer can be found in the "OS Epoch or Format version" section of https://clearlinux.org/documentation/mixer.html. Also see [[Format-bump-rationale]].
+More details about how this feature relates to using the Clear Linux mixer can be found in the "OS Epoch or Format version" section of the [Clear Linux Mixer documentation](https://clearlinux.org/documentation/clear-linux/guides/maintenance/mixer). Also see [[Format-bump-rationale]].
 
 The following process describes how format bumps operate, without tying the details to the Clear Linux mixer. 
 
