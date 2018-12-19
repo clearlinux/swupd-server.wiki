@@ -1,3 +1,7 @@
+**NOTE:** swupd-server is no longer used in the Clear Linux Project, as all of its functionality has been ported to https://github.com/clearlinux/mixer-tools. As such, this documentation is in part out-of-date with respect to Clear Linux OS.
+
+***
+
 # Overview
 
 The swupd-server project provides a reference implementation of a software
